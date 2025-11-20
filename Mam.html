@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Addition</title>
+</head>
+<body>
+  Number 1: <input type="text" id="num1"><br>
+  Number 2: <input type="text" id="num2"><br>
+  <button onclick="checkInput()">Addition</button>
+
+  <script>
+    function checkInput() {
+      const num1 = parseFloat(document.getElementById("num1").value);
+      const num2 = parseFloat(document.getElementById("num2").value);
+      const sum = num1 + num2;
+      alert("Sum: " + sum);
+    }
+  </script>
+</body>
+</html>
